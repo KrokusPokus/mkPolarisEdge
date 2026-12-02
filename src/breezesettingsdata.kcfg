@@ -62,7 +62,7 @@
 
     <!-- width of the highlight line, in pixel rows of the 4 px frame: 1 the thin line in pixel 1, 2 the bold line in
          pixels 0 and 1 (the "B" variants), 3 and 4 grow one row further in each (4 covers the whole frame).
-         Switched off by ActiveHighlight HighlightNone. Replaces ActiveHighlightBold of version 1.0 (true: 2), see loadSettings() in breeze.h. -->
+         Switched off by ActiveHighlight HighlightNone. -->
     <entry name="ActiveHighlightWidth" type="Int">
       <default>1</default>
       <min>1</min>

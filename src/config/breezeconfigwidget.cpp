@@ -102,7 +102,7 @@ int ConfigWidget::highlightWidth() const
 void ConfigWidget::load()
 {
     m_internalSettings = InternalSettingsPtr(new InternalSettings());
-    loadSettings(*m_internalSettings);
+    m_internalSettings->load();
     setUi(*m_internalSettings);
     updateChanged();
 }
@@ -124,9 +124,6 @@ void ConfigWidget::save()
     m_internalSettings->setShadowColor(m_ui.shadowColor->color());
 
     m_internalSettings->save();
-    // ActiveHighlightBold of version 1.0 is replaced by ActiveHighlightWidth (see loadSettings)
-    KConfigGroup(m_internalSettings->config(), QStringLiteral("Windeco")).deleteEntry("ActiveHighlightBold");
-    m_internalSettings->config()->sync();
     m_configuration->sync();
     updateChanged();
 

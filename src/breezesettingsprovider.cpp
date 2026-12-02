@@ -43,7 +43,7 @@ void SettingsProvider::reconfigure()
         m_defaultSettings->setCurrentGroup(QStringLiteral("Windeco"));
     }
 
-    loadSettings(*m_defaultSettings);
+    m_defaultSettings->load();
 }
 
 //__________________________________________________________________
